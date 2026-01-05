@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroWater X | Futuristic Water Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header>
+            <div class="brand">
+                <div class="logo-container">
+                    <i data-lucide="droplet" style="color: white;"></i>
+                </div>
+                <div class="brand-info">
+                    <h1>AgroWater X</h1>
+                    <p class="tagline">Where Water Meets Intelligence</p>
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="glass-panel" style="padding: 0.5rem 1rem; display: flex; align-items: center; gap: 1rem;">
+                    <div class="status-indicator">
+                        <span
+                            style="display: inline-block; width: 8px; height: 8px; background: var(--safe); border-radius: 50%; box-shadow: 0 0 10px var(--safe);"></span>
+                        <span style="font-size: 0.8rem; color: var(--text-dim);">System Active</span>
+                    </div>
+                    <div style="width: 1px; height: 20px; background: var(--panel-border);"></div>
+                    <div class="user-profile" style="display: flex; align-items: center; gap: 0.5rem;">
+                        <i data-lucide="user" style="width: 18px; color: var(--text-dim);"></i>
+                        <span style="font-size: 0.9rem; font-weight: 500;">Farmer Admin</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-banner glass-panel">
+            <div class="hero-overlay">
+                <h2>The Future of Water</h2>
+                <p>AgroWater X utilizes hyper-precise AI to monitor every drop, ensuring life flourishes through
+                    sustainable precision intelligence.</p>
+                <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                    <button class="glass-panel"
+                        style="padding: 0.6rem 1.5rem; background: var(--grad-primary); color: black; border: none; font-weight: 700; border-radius: 12px; cursor: pointer;">Initialize
+                        Scan</button>
+                    <button class="glass-panel"
+                        style="padding: 0.6rem 1.5rem; background: rgba(255,255,255,0.05); color: white; border-radius: 12px; cursor: pointer;">System
+                        Health</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hero Stats Dashboard -->
+        <div class="dashboard-grid">
+            <div class="glass-panel stat-card animate-float">
+                <div class="stat-header">
+                    <span>Total Water Used</span>
+                    <i data-lucide="activity" style="width: 16px; color: var(--aqua-blue);"></i>
+                </div>
+                <div class="stat-value" id="stat-water-used">1,240k L</div>
+                <div class="stat-footer">
+                    <i data-lucide="arrow-down" style="width: 14px;" class="trend-up"></i>
+                    <span class="trend-up">12% vs last month</span>
+                </div>
+            </div>
+
+            <div class="glass-panel stat-card animate-float" style="animation-delay: 0.2s;">
+                <div class="stat-header">
+                    <span>Water Saved</span>
+                    <i data-lucide="shield-check" style="width: 16px; color: var(--eco-green);"></i>
+                </div>
+                <div class="stat-value" id="stat-water-saved">42.5k L</div>
+                <div class="stat-footer">
+                    <span class="trend-up">Target: 50k L</span>
+                </div>
+            </div>
+
+            <div class="glass-panel stat-card animate-float" style="animation-delay: 0.4s;">
+                <div class="stat-header">
+                    <span>Efficiency Index</span>
+                    <i data-lucide="zap" style="width: 16px; color: #fbbf24;"></i>
+                </div>
+                <div class="stat-value" id="stat-efficiency">94%</div>
+                <div class="stat-footer">
+                    <span style="color: var(--text-dim);">AI Optimized</span>
+                </div>
+            </div>
+
+            <div class="glass-panel stat-card animate-float" style="animation-delay: 0.6s;">
+                <div class="stat-header">
+                    <span>Active Sensors</span>
+                    <i data-lucide="cpu" style="width: 16px; color: #a855f7;"></i>
+                </div>
+                <div class="stat-value" id="stat-sensors">128</div>
+                <div class="stat-footer">
+                    <span style="color: var(--text-dim);">4 Fields monitoring</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Dashboard Content -->
+        <main class="main-content">
+            <!-- Left: Field Intelligence -->
+            <section class="field-intelligence">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                    <h2 style="font-size: 1.25rem; font-weight: 600;">Field Intelligence</h2>
+                    <button class="glass-panel"
+                        style="padding: 0.4rem 1rem; font-size: 0.8rem; cursor: pointer; border-radius: 12px;">Map
+                        View</button>
+                </div>
+
+                <div class="field-grid" id="field-container">
+                    <!-- Fields will be injected by JavaScript -->
+                    <div class="glass-panel field-card loading-skeleton" style="height: 200px;"></div>
+                    <div class="glass-panel field-card loading-skeleton" style="height: 200px;"></div>
+                </div>
+            </section>
+
+            <!-- Right: AI Brain & Weather -->
+            <aside class="sidebar" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <!-- AI Brain Section -->
+                <div class="glass-panel ai-brain-panel">
+                    <div class="ai-pulse"></div>
+                    <h3
+                        style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; font-size: 1.1rem;">
+                        <i data-lucide="brain" style="color: var(--aqua-blue);"></i>
+                        AI Brain — Thinking Ahead
+                    </h3>
+
+                    <div class="prediction-timeline" style="margin-bottom: 1.5rem;">
+                        <p style="font-size: 0.8rem; color: var(--text-dim); margin-bottom: 0.5rem;">NEXT 24 HOURS</p>
+                        <div
+                            style="height: 4px; background: var(--panel-border); border-radius: 2px; position: relative;">
+                            <div
+                                style="position: absolute; left: 0; top: 0; bottom: 0; width: 65%; background: var(--grad-primary); border-radius: 2px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-recommendation"
+                        style="background: rgba(255,255,255,0.03); border-radius: 16px; padding: 1rem;">
+                        <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem;">
+                            <i data-lucide="lightbulb" style="width: 16px; color: #fbbf24;"></i>
+                            <span style="font-size: 0.85rem; font-weight: 600;">Smart Recommendation</span>
+                        </div>
+                        <p style="font-size: 0.8rem; color: var(--text-dim); line-height: 1.5;">Reduce irrigation in
+                            Field 3 by 15% due to incoming precipitation. Save 400L of water.</p>
+                        <div
+                            style="margin-top: 1rem; display: flex; justify-content: space-between; align-items: center;">
+                            <span style="font-size: 0.75rem; color: var(--eco-green);">Confidence: 98%</span>
+                            <button
+                                style="background: var(--aqua-blue); border: none; padding: 0.4rem 0.8rem; border-radius: 8px; color: black; font-weight: 600; font-size: 0.75rem; cursor: pointer;">Deploy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weather Card -->
+                <div class="glass-panel weather-card"
+                    style="min-height: 220px; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div class="weather-header" style="display: flex; justify-content: space-between;">
+                        <div>
+                            <h3 style="font-size: 1rem;">Salinas Valley</h3>
+                            <p style="font-size: 0.8rem; color: var(--text-dim);">Mainly Sunny</p>
+                        </div>
+                        <i data-lucide="sun" style="width: 32px; height: 32px; color: #fbbf24;"></i>
+                    </div>
+
+                    <div class="weather-main" style="display: flex; align-items: baseline; gap: 0.5rem;">
+                        <span style="font-size: 3rem; font-weight: 700;">24°</span>
+                        <span style="color: var(--text-dim);">Celcius</span>
+                    </div>
+
+                    <div class="weather-forecast"
+                        style="display: flex; justify-content: space-between; padding-top: 1rem; border-top: 1px solid var(--panel-border);">
+                        <div style="text-align: center;">
+                            <p style="font-size: 0.7rem; color: var(--text-dim);">MON</p>
+                            <i data-lucide="cloud-rain"
+                                style="width: 16px; margin: 0.25rem 0; color: var(--aqua-blue);"></i>
+                            <p style="font-size: 0.75rem; font-weight: 600;">22°</p>
+                        </div>
+                        <div style="text-align: center;">
+                            <p style="font-size: 0.7rem; color: var(--text-dim);">TUE</p>
+                            <i data-lucide="sun" style="width: 16px; margin: 0.25rem 0; color: #fbbf24;"></i>
+                            <p style="font-size: 0.75rem; font-weight: 600;">26°</p>
+                        </div>
+                        <div style="text-align: center;">
+                            <p style="font-size: 0.7rem; color: var(--text-dim);">WED</p>
+                            <i data-lucide="cloud" style="width: 16px; margin: 0.25rem 0; color: #fff;"></i>
+                            <p style="font-size: 0.75rem; font-weight: 600;">23°</p>
+                        </div>
+                        <div style="text-align: center;">
+                            <p style="font-size: 0.7rem; color: var(--text-dim);">THU</p>
+                            <i data-lucide="sun" style="width: 16px; margin: 0.25rem 0; color: #fbbf24;"></i>
+                            <p style="font-size: 0.75rem; font-weight: 600;">28°</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </main>
+
+        <!-- Alerts Section -->
+        <footer style="margin-top: 2rem;">
+            <div class="glass-panel"
+                style="display: flex; align-items: center; justify-content: space-between; border-left: 4px solid var(--safe);">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <div style="background: rgba(16, 185, 129, 0.1); padding: 0.5rem; border-radius: 10px;">
+                        <i data-lucide="check-circle" style="color: var(--safe); width: 20px;"></i>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 0.9rem; font-weight: 600;">All Systems Optimal</h4>
+                        <p style="font-size: 0.75rem; color: var(--text-dim);">Next satellite scan in 14 minutes</p>
+                    </div>
+                </div>
+                <button
+                    style="background: none; border: 1px solid var(--panel-border); color: var(--text-dim); padding: 0.4rem 1rem; border-radius: 8px; font-size: 0.8rem; cursor: pointer;">History</button>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
