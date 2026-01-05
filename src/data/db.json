@@ -1,0 +1,153 @@
+{
+    "crops": [
+        {
+            "name": "Wheat",
+            "thresholds": {
+                "moisture": {
+                    "min": 30,
+                    "max": 50
+                },
+                "temp": {
+                    "min": 15,
+                    "max": 30
+                },
+                "npk": {
+                    "n": "Medium",
+                    "p": "Medium",
+                    "k": "Medium"
+                }
+            },
+            "waterNeeds": "30 L/m²",
+            "fertilizer": "Urea / DAP"
+        },
+        {
+            "name": "Vineyard",
+            "thresholds": {
+                "moisture": {
+                    "min": 40,
+                    "max": 65
+                },
+                "temp": {
+                    "min": 20,
+                    "max": 35
+                },
+                "npk": {
+                    "n": "High",
+                    "p": "Low",
+                    "k": "High"
+                }
+            },
+            "waterNeeds": "25 L/m²",
+            "fertilizer": "NPK 10-10-10"
+        },
+        {
+            "name": "Orchard",
+            "thresholds": {
+                "moisture": {
+                    "min": 35,
+                    "max": 60
+                },
+                "temp": {
+                    "min": 18,
+                    "max": 32
+                },
+                "npk": {
+                    "n": "Medium",
+                    "p": "High",
+                    "k": "Medium"
+                }
+            },
+            "waterNeeds": "40 L/m²",
+            "fertilizer": "Potassium Sulfate"
+        }
+    ],
+    "fields": [
+        {
+            "id": 1,
+            "name": "North Vineyard",
+            "crop": "Vineyard",
+            "soilType": "Loamy",
+            "status": "OPTIMAL",
+            "currentMetrics": {
+                "moisture": 62.4,
+                "temp": 24.2,
+                "humidity": 45,
+                "nitrogen": 85,
+                "phosphorus": 42,
+                "potassium": 78
+            },
+            "history": [
+                {
+                    "time": "08:00",
+                    "moisture": 65
+                },
+                {
+                    "time": "12:00",
+                    "moisture": 63
+                },
+                {
+                    "time": "16:00",
+                    "moisture": 61
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "West Orchard",
+            "crop": "Orchard",
+            "soilType": "Clay",
+            "status": "WARNING",
+            "currentMetrics": {
+                "moisture": 38.8,
+                "temp": 29.5,
+                "humidity": 40,
+                "nitrogen": 45,
+                "phosphorus": 65,
+                "potassium": 50
+            },
+            "history": [
+                {
+                    "time": "08:00",
+                    "moisture": 45
+                },
+                {
+                    "time": "12:00",
+                    "moisture": 42
+                },
+                {
+                    "time": "16:00",
+                    "moisture": 39
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "East Plains",
+            "crop": "Wheat",
+            "soilType": "Sandy",
+            "status": "OPTIMAL",
+            "currentMetrics": {
+                "moisture": 48.2,
+                "temp": 22.1,
+                "humidity": 55,
+                "nitrogen": 70,
+                "phosphorus": 35,
+                "potassium": 65
+            },
+            "history": [
+                {
+                    "time": "08:00",
+                    "moisture": 52
+                },
+                {
+                    "time": "12:00",
+                    "moisture": 50
+                },
+                {
+                    "time": "16:00",
+                    "moisture": 49
+                }
+            ]
+        }
+    ]
+}
